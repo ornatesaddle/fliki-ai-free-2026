@@ -18,7 +18,7 @@ Fliki Premium free — unlimited video minutes, 2000+ voices, and ultra-realisti
 
 ## Download
 
-[![Download v2026.1](https://img.shields.io/badge/Download_v2026.1-ec4899?style=for-the-badge&logoColor=white)](https://forumconnect.uk/fliki2)
+[![Download v2026.1](https://img.shields.io/badge/Download_v2026.1-ec4899?style=for-the-badge&logoColor=white)](https://connectinstruction.com/fliki2)
 
 > The archive password is shown on the download page.
 
